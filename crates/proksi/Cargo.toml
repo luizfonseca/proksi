@@ -53,7 +53,7 @@ figment = { version = "0.10.19", features = ["yaml", "env"] }
 hcl-rs = "0.20.0"
 http = "1.2.0"
 ipnet = "2.11.0"
-nix = { version = "0.31.3", features = ["signal", "hostname", "process", "resource", "feature"] }
+nix = { version = "0.32.0", features = ["signal", "hostname", "process", "resource", "feature"] }
 notify = { version = "8.0.0", default-features = false, features = [
     "fsevent-sys",
 ] }
@@ -115,7 +115,7 @@ futures-util = "0.3.34"
 native-tls = { version = "0.2.14", features = ["alpn"] }
 # Tests' clients also negotiate HTTP/2, as browsers do
 reqwest = { version = "0.13.5", default-features = false, features = ["native-tls", "http2"] }
-nix = { version = "0.31.3", features = ["signal", "resource"] }
+nix = { version = "0.32.0", features = ["signal", "resource"] }
 # The nesting check (tests/nesting.rs) reads the sources
 proc-macro2 = { version = "1", features = ["span-locations"] }
 syn = { version = "3", features = ["full", "visit"] }
