@@ -45,7 +45,7 @@ anyhow = "1.0.104"
 arc-swap = "1.7.1"
 schemars = "1.2.3"
 async-trait = "0.1.89"
-bollard = "0.21.1"
+bollard = "0.22.0"
 bytes = "1.11.1"
 clap = { version = "4.5.53", features = ["derive", "cargo"] }
 dashmap = "6.1.0"
